@@ -1,0 +1,27 @@
+h1, h2, h3, h4, h5, h6, .h7, .h8, .h9, .h10 {
+    user-select: none;
+}
+
+body {
+    background-color: white;
+}
+
+.h7 {
+    font-size: 0.6em;
+    font-weight: bold;
+}
+
+.h8 {
+    font-size: 0.5em;
+    font-weight: bold;
+}
+
+.h9 {
+    font-size: 0.4em;
+    font-weight: bold;
+}
+
+.h10 {
+    font-size: 0.3em;
+    font-weight: bold;
+}
